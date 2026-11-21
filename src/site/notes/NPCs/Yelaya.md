@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/NPCs/Yelaya/","tags":["NPC"],"dg-note-properties":{"Type":"NPC","tags":["NPC"],"beziehung_helden":"Unbekannt","fraktion":"Keine","Ort":null,"status":"aktiv","kurzbeschreibung":null,"aliases":null}}
+{"dg-publish":true,"permalink":"/NPCs/Yelaya/","tags":["NPC"],"dg-note-properties":{"Type":"NPC","tags":["NPC"],"beziehung_helden":"Unbekannt","fraktion":"Keine","Ort":null,"status":"aktiv","kurzbeschreibung":"Hexe von Malqis","aliases":null}}
 ---
 
 
@@ -17,7 +17,6 @@ Yelaya ist 24 Jahre alt, 1,68 Schritt groß und von betörender Schönheit . Sie
 
 ## Zitate
 
-> *(In den Quellen sind keine wörtlichen Zitate von Yelaya überliefert; die folgenden Sätze entsprechen ihrer Charakterisierung :)*
 > „Kommt mir nicht zu nahe – ihr kennt den Zorn der Schwesternschaft nicht!“
 > „Ihr glaubt wohl, ihr könnt mich durchschauen? Niemand weist mich ungestraft ab!“
 
