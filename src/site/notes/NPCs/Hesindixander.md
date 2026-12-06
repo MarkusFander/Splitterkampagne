@@ -7,7 +7,7 @@
 
 > [!tip] Auf einen Blick
 > **Wer:** Junger Hesinde-Novize und treuer Schüler des Geweihten [[NPCs/Andramis\|Andramis]].
-> **Wo:** Zuletzt verschollen im Südosten von [[Orte/Malqis\|Malqis]]; Leiche in Session [[Sessions/2026/2026-12-05\|2026-12-05]] auf den versteckten Weinplantagen bei [[Orte/Keshal Levthanijat\|Keshal Levthanijat]] entdeckt.
+> **Wo:** Zuletzt verschollen im Südosten von [[Orte/Malqis\|Malqis]]; Leiche auf den versteckten Weinplantagen bei [[Orte/Keshal Levthanijat\|Keshal Levthanijat]] entdeckt.
 > 
 ## Erscheinung
 
