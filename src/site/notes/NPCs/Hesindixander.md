@@ -6,12 +6,11 @@
 # Hesindixander
 
 > [!tip] Auf einen Blick
-> **Wer:** Junger Hesinde-Novize und treuer Schüler des Geweihten [[NPCs/Andramis\|Andramis]].
+> **Wer:** Junger Hesinde-Novize und treuer Schüler des Geweihten [[NPCs/Andramis\|Andramis]]. Er  übernahm alle Besorgungen für seinen zurückgezogen lebenden Meister.
 > **Wo:** Zuletzt verschollen im Südosten von [[Orte/Malqis\|Malqis]]; Leiche auf den versteckten Weinplantagen bei [[Orte/Keshal Levthanijat\|Keshal Levthanijat]] entdeckt.
 > 
 ## Erscheinung
 
-*(Im Abenteuerband „Schleiertanz“ nicht näher beschrieben – junger Hesinde-Novize, der alle Besorgungen für seinen zurückgezogen lebenden Meister übernahm.)*
 
 ## Zitate
 
