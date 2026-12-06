@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Laender/Baroni Malqis/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Laender/Baroni Malqis/","dg-note-properties":{"Type":["Land"]}}
 ---
 
 # Baronie Malqis

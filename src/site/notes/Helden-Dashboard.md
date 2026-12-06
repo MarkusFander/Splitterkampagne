@@ -78,6 +78,7 @@ views:
         - or:
             - Type == ["Stadt"]
             - Type == ["Gebäude"]
+            - Type == ["Land"]  
     order:
       - file.name
     sort: []
