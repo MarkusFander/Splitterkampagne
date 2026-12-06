@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/NPCs/Reandara/","tags":["NPC"],"dg-note-properties":{"Type":"NPC","tags":["NPC"],"beziehung_helden":"Unbekannt","fraktion":"Keine","Ort":["Wald von Da'Scheahr "],"status":"aktiv","kurzbeschreibung":"Hexe von Malqis","aliases":null}}
+{"dg-publish":true,"permalink":"/NPCs/Reandara/","tags":["NPC"],"dg-note-properties":{"Type":"NPC","tags":["NPC"],"beziehung_helden":"Wohlwollend","fraktion":"Keine","Ort":["Wald von Da'Scheahr "],"status":"aktiv","kurzbeschreibung":"Hexe von Malqis","aliases":null}}
 ---
 
 # Reandara

@@ -21,20 +21,9 @@
 ## 🏛️ Wichtige Örtlichkeiten in der Stadt
 
 ### Beyrounspalast (Haichaebenim-Palast)
-Achtseitiges, festungsartiges Bauwerk am Rande des ummauerten Sippenviertels der Haichaebenim. Enthält den Herrschersaal (mit einer exakten Kopie von Donations Seelensplitterbild hinter dem Thron), reichhaltige Wohnräume, Schreibstuben, Dachgärten und Weinkeller.
-### Tempel des Praios
-Gewaltiger Steinbau im Zentrum. Die Haupthalle ist ungeweiht und ihrer Schätze beraubt, es brennt kein ewiges Licht. Messen werden von Praiot [[NPCs/Arras Al'Achami\|Arras]] al'Achami unter freiem Himmel auf den Tempelstufen abgehalten.
-### Herberge „Zum Sonnenschein
-Direkt am Tempelplatz gelegen; die sauberste und beste Absteige am Platz.
-### Hafenanlagen
-Im Schlamm versunkene, baufällige Holzstege. 
-### Opferschrein des Efferd
-Am Kai befindet sich ein moosbewachsener Opferschrein des Efferd.
-### Fischerschenke „Perlensucher“
-Einfache Hafenschenke, Treffpunkt lokaler Fischer.
-### Der Markt:  
-Labyrinthartiges Gewirr aus engen Holzständen vor dem Praios-Tempel. Gehandelt werden vor allem Ziegenkäse, getrockneter Fisch und Tonwaren.
-### Bordell „Der Lustgarten B.......Ls“
+
+<!--GEHEIM-->
+![Grundriss_Plasat_Malqis.png](/img/user/Sessions/2026/Attachment/Grundriss_Plasat_Malqis.png)
 
 ### Schenke „Schändertod“
  Treffpunkt für den Pöbel der Stadt.

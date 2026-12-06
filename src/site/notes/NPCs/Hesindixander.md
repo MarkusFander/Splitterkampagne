@@ -11,7 +11,7 @@
 > 
 ## Erscheinung
 
-
+![Pasted image 20261206122553.png](/img/user/NPCs/Attachment/Pasted%20image%2020261206122553.png)
 ## Zitate
 
 > *„Shazandra, Herrin, Bhal’Khalil, Schwarzer Weinberg, Südosten, Keshal Levthanijat, gefangen, sterbe, tödliche Weinranken…“* *(Letzte Göttliche Verständigung an [[NPCs/Andramis\|Andramis]], Buch S. 56)*

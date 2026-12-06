@@ -116,6 +116,7 @@ views:
         - Type != ["Stadt"]
         - Type != ["Gebäude"]
         - Type != ["Session"]
+        - Type != ["Land"]
     order:
       - file.name
 

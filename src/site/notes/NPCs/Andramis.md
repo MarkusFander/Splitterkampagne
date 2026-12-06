@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/NPCs/Andramis/","tags":["NPC"],"dg-note-properties":{"Type":"NPC","tags":["NPC"],"beziehung_helden":"Unbekannt","fraktion":"Keine","Ort":null,"status":"aktiv","kurzbeschreibung":null,"aliases":null}}
+{"dg-publish":true,"permalink":"/NPCs/Andramis/","tags":["NPC"],"dg-note-properties":{"Type":"NPC","tags":["NPC"],"beziehung_helden":"Wohlwollend","fraktion":"Keine","Ort":["[[Orte/Malqis]]"],"status":"aktiv","kurzbeschreibung":"78-jähriger, verschrobener Hesinde-Geweihter westlich von Malqis","aliases":null}}
 ---
 
 

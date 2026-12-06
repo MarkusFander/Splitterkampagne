@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/NPCs/Elaisha saba Suleika/","tags":["NPC"],"dg-note-properties":{"Type":"NPC","tags":["NPC"],"beziehung_helden":"Neutral","fraktion":"Keine","Ort":["Wald von Da'Scheahr "],"status":"aktiv","kurzbeschreibung":"Zirkelführerin der Hexen von Malqis","aliases":["Elaisha"]}}
+{"dg-publish":true,"permalink":"/NPCs/Elaisha saba Suleika/","tags":["NPC"],"dg-note-properties":{"Type":"NPC","tags":["NPC"],"beziehung_helden":"Wohlwollend","fraktion":"Keine","Ort":["Wald von Da'Scheahr "],"status":"aktiv","kurzbeschreibung":"Zirkelführerin der Hexen von Malqis","aliases":["Elaisha"]}}
 ---
 
 # Elaisha saba Suleika
